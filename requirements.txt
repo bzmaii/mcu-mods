@@ -1,0 +1,6 @@
+# tools/ 目录下反汇编/验证脚本的 Python 依赖
+# 用法：pip install -r requirements.txt
+capstone>=5.0
+pyelftools>=0.31
+# 可选：分析 App 的 Hermes 字节码（readex.py 需要）
+# hermes-dec==0.1.8
