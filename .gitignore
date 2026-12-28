@@ -1,0 +1,27 @@
+# 专有二进制、成品安装包、私钥与分析临时文件（不提交到 Git，大文件请走 GitHub Releases）
+*.apk
+*.apks
+*.idsig
+*.ipa
+*.keystore
+*.jks
+*.p12
+*.pk8
+*.p7b
+*.bundle
+*.bundle.*
+*.orig
+*.patched
+
+# 车机提取的专有 ELF 二进制
+QtCarServer
+QtCar
+libQtCarGUI.so*
+libQtCarVAPI.so*
+
+# Python / macOS 杂项
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
